@@ -1,4 +1,5 @@
-Implementing AVL trees in Java
+**Implementing AVL trees in Java**
+
 Many sites cover the rotations necessary for insert and delete.  Implementing AVL trees presents several choices:
 1. Recursion or loops
 2. Store height or balance factor at each node
