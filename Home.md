@@ -1,4 +1,4 @@
-Implementing AVL trees in Java
+**Implementing AVL trees in Java**
 
 Many sites cover the rotations necessary for insert and delete. Implementing AVL trees presents several choices:
 
