@@ -2,7 +2,8 @@ In almost every online discussion of AVL vs. Red-black trees there is a statemen
 * AVL trees are more rigidly balanced so they are faster for lookups
 * Red-black trees perform fewer rotations so they are faster for inserts
 
-For example, see the discussion on Stack Overflow here, [https://stackoverflow.com/questions/13852870/red-black-tree-over-avl-tree](here)
+For example, see this discussion on 
+[Stack Overflow](https://stackoverflow.com/questions/13852870/red-black-tree-over-avl-tree)
 
 Honestly, the vagueness of these statements greatly annoys me.  Are these assumptions about performance valid enough to choose one balanced binary tree or another?  Let's insert the same sequence of values into both trees and count the rotations and see what the **actual** numbers are.
 
