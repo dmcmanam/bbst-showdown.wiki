@@ -25,7 +25,7 @@ Now the numbers for AVL, WAVL and Red-Black trees:
 | WAVL | 300,000| 21 | 411,552 |
 | Red-black |  300,000|  23 | 506,609 |
 
-Interesting?  The red-black tree performs more rotations and build a taller tree, the worst of both worlds.  I'll leave out runtimes but red-black also was the slowest and would likely perform the worst on lookups too since the tree is taller.  The code is attached to this project.  
+Interesting?  The red-black tree performs more rotations and builds a taller tree, the worst of both worlds.  I'll leave out runtimes but red-black was the slowest and would likely perform the worst on lookups too since the tree is taller.  The code is attached to this project.  
 
 Do you have real world tests you would like incorporated into this result?  Please email me - dmcmanam gmail.
 Do you have a real world use case where your team assumed red-black trees would be faster but never tested it?  I would enjoy hearing that too.
