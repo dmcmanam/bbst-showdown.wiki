@@ -20,7 +20,7 @@ This project has an AVL tree implementation in Java using **balance factor, pare
 		    x.right.balance = 0;
 		    rotateLeft(x);
 
-Later research demonstrated a new way to define and implement AVL trees, instead of balance factor as the difference in height of the child nodes, rank and rank difference are used.  Rank is the difference in height with the parent node.  All nodes in an AVL tree must have a rank difference of 1 or 2.  When rank is stored at each node (equivalent to height for AVL trees) the code for retracing after insertion is fairly simple.
+Later research demonstrated a new way to define and implement AVL trees, instead of balance factor as the difference in height of the child nodes, rank and rank difference are used.  Rank is equivalent to height for AVL trees and rank difference is the difference in height with the **parent** node.  All nodes in an AVL tree must have a rank difference of 1 or 2.  When rank is stored at each node (equivalent to height for AVL trees) the code for retracing after insertion is fairly simple.
 
     private void fixAfterInsertion(Entry<K, V> x) {
 	x.rank++;
